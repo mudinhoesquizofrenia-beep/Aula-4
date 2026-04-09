@@ -1,0 +1,96 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #ff7e5f, #feb47b);
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* Container principal */
+.container {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Título */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Botões */
+button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Botões com imagens */
+.btn-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff5f2;
+}
+
+.btn-item img {
+    width: 50px;
+    border-radius: 8px;
+}
+
+/* Hover */
+button:hover {
+    transform: scale(1.03);
+    background: #ffe0d6;
+}
+
+/* Carrinho */
+#lista-carrinho {
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 10px;
+    min-height: 80px;
+    margin-top: 10px;
+}
+
+/* Total */
+#total {
+    display: block;
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: right;
+}
+
+/* Resultado */
+.resultado {
+    margin-top: 10px;
+    padding: 10px;
+    background: #dff9fb;
+    border-left: 5px solid #00a8ff;
+    border-radius: 5px;
+}
+
+/* Botão limpar */
+.btn-limpar {
+    background: #ff4d4d;
+    color: white;
+}
+
+.btn-limpar:hover {
+    background: #e60000;
+}
+
+/* Ícones */
+.icon {
+    margin-right: 8px;
+}
